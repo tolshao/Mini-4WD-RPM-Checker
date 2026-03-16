@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-speed-lines: speed-lines 0.5s linear infinite;
+  --animate-magnum-tornado: magnum-tornado 0.2s ease-in-out infinite;
+  --animate-sonic-glow: sonic-glow 1.5s ease-in-out infinite alternate;
+  
+  @keyframes speed-lines {
+    0% { background-position: 0 0; }
+    100% { background-position: -200px 0; }
+  }
+  
+  @keyframes magnum-tornado {
+    0%, 100% { transform: rotate(-1deg) scale(1); filter: drop-shadow(0 0 15px rgba(59,130,246,0.8)); }
+    50% { transform: rotate(1deg) scale(1.02); filter: drop-shadow(0 0 30px rgba(255,255,255,1)); }
+  }
+  
+  @keyframes sonic-glow {
+    0% { box-shadow: 0 0 10px rgba(220,38,38,0.2), inset 0 0 10px rgba(220,38,38,0.1); }
+    100% { box-shadow: 0 0 30px rgba(220,38,38,0.6), inset 0 0 20px rgba(220,38,38,0.3); }
+  }
+}
+
+.bg-speed-lines {
+  background-image: repeating-linear-gradient(
+    90deg,
+    transparent,
+    transparent 10px,
+    rgba(255, 255, 255, 0.05) 10px,
+    rgba(255, 255, 255, 0.05) 20px
+  );
+  background-size: 200px 100%;
+}

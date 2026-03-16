@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Mini 4WD RPM Checker",
+  "description": "Analyze motor sound to calculate RPM and theoretical speed of Mini 4WD cars.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
